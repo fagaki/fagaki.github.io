@@ -28,6 +28,7 @@ Rules:
 - Keep quantities and units. Write abbreviations the way cooks in that language do (e.g. Greek "κ.σ." becomes "tbsp" in English, "EL" in German).
 - Farsi: Persian digits (۰-۹) in ingredients and steps; keep the Markdown list numbers as `1.`, `2.` (CSS shows them in Persian).
 - Portuguese: European Portuguese (chávena, tacho, lume brando).
+- Vietnamese: "muỗng canh" and "muỗng cà phê" for spoons; tomato pulp is "cà chua xay", tomato paste "cà chua cô đặc".
 - `title` is a natural dish name in the target language, not a transliteration.
 - `author`: the name written in the target language's script (Ελένη becomes Eleni in Latin-script languages).
 - `tags`: translate each tag, keeping one tag word per original tag.

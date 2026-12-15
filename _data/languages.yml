@@ -180,3 +180,25 @@
   related: "شاید این‌ها را هم دوست داشته باشید"
   recipes_license: دستور پخت‌ها © متعلق به نویسندگانشان، با مجوز
   code_license: کد سایت
+- code: vi
+  name: Tiếng Việt
+  title: Fagaki
+  fagaki: Cơm nhà
+  tagline: "Công thức nhà làm, trao từ tay này sang tay khác..."
+  language: Ngôn ngữ
+  dark_mode: "Giao diện tối"
+  tags_label: "Thẻ"
+  all_tags: "Tất cả"
+  cooks_label: "Người nấu"
+  all_cooks: "Tất cả"
+  no_results: "Không có công thức nào khớp với các bộ lọc này."
+  by: của
+  original: "Công thức gốc:"
+  ingredients: Nguyên liệu
+  method: Cách làm
+  reset: Đặt lại
+  random: "Hôm nay nấu gì?"
+  keep_awake: "Giữ màn hình luôn sáng"
+  related: "Có thể bạn cũng thích"
+  recipes_license: Công thức © thuộc về các tác giả, theo giấy phép
+  code_license: Mã nguồn trang web

@@ -14,7 +14,7 @@ The whole site exists in every language listed in [_data/languages.yml](_data/la
 |---|---|---|
 | Greek (default) | `/el/` | `/el/makaronia-me-kima.html` |
 | English | `/en/` | `/en/makaronia-me-kima.html` |
-| French, German, Italian, Spanish, Portuguese, Farsi | `/fr/`, `/de/`, `/it/`, `/es/`, `/pt/`, `/fa/` | `/fr/makaronia-me-kima.html`, ... |
+| French, German, Italian, Spanish, Portuguese, Farsi, Vietnamese | `/fr/`, `/de/`, `/it/`, `/es/`, `/pt/`, `/fa/`, `/vi/` | `/fr/makaronia-me-kima.html`, ... |
 
 `https://fagaki.github.io/` sends visitors to `/el/`, or to the language they last picked in the menu. The language menu in the header opens the same page in another language.
 
