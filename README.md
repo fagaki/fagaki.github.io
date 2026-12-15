@@ -64,7 +64,7 @@ Tips:
 
 - Ingredients are checkboxes. Ticks are remembered in the visitor's browser, shared across the language versions of a recipe, and there is a Reset button.
 - Each translated recipe links to its original.
-- Each home page has search (name, ingredient, cook; accents ignored) and a tag filter. Links like `/en/?tag=soup` or `/en/?q=lentils` open with the filter already set.
+- Each home page filters recipes by tag and by cook. Links like `/en/?tag=soup` or `/en/?cook=Anthoula` open with the filter already set. A "What should I cook today?" button opens a random recipe among those shown.
 - Clean print layout, sitemap, `hreflang` links between languages and schema.org Recipe data.
 
 ## Preview locally
@@ -99,7 +99,7 @@ _includes/recipe-card.html  one recipe card (home page, related recipes)
 _recipes/<code>/       one folder of recipes per language
 <code>/index.html      one home page per language
 index.html             redirects / to the visitor's language
-assets/                site.css, site.js (menu, ticks, wake lock, search, random), img/ (icons, link preview)
+assets/                site.css, site.js (menu, theme, ticks, wake lock, filters, random), img/ (icons, link preview)
 TEMPLATE.md            blank recipe to copy
 CLAUDE.md              translation rules for Claude Code
 ```

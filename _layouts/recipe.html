@@ -9,7 +9,7 @@ layout: default
   <h1>{{ page.title }}</h1>
 
   <p class="meta">
-    {% if page.author %}<span>{{ language.by }} {{ page.author }}</span>{% endif %}
+    {% if page.author %}<span>{{ language.by }} <a href="{{ home }}?cook={{ page.author | url_encode }}">{{ page.author }}</a></span>{% endif %}
     {% for tag in page.tags %}<a class="tag" href="{{ home }}?tag={{ tag | url_encode }}">{{ tag }}</a>{% endfor %}
   </p>
 

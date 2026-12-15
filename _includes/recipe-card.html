@@ -2,8 +2,7 @@
 One recipe as a card. Parameters: recipe, language. The title link covers the whole card.
 {%- endcomment -%}
 {%- assign r = include.recipe -%}
-<li class="card" data-tags="{{ r.tags | join: ',' | escape }}"
-    data-text="{{ r.title | escape }} {{ r.author | escape }} {{ r.tags | join: ' ' | escape }} {{ r.ingredients | join: ' ' | escape }}">
+<li class="card" data-tags="{{ r.tags | join: ',' | escape }}" data-cook="{{ r.author | escape }}">
   <a class="card-title" href="{{ r.url | relative_url }}">{{ r.title }}</a>
   {% if r.author %}<span class="meta">{{ include.language.by }} {{ r.author }}</span>{% endif %}
   {% if r.tags %}<span class="card-tags">{% for tag in r.tags %}<span class="tag">{{ tag }}</span>{% endfor %}</span>{% endif %}

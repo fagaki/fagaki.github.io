@@ -7,19 +7,40 @@ layout: default
 {%- assign recipes = site.recipes | where_exp: "recipe", "recipe.url contains prefix" | sort_natural: "title" -%}
 {%- assign tags = "" | split: "" -%}
 {%- for recipe in recipes -%}{%- if recipe.tags -%}{%- assign tags = tags | concat: recipe.tags -%}{%- endif -%}{%- endfor -%}
-{%- assign tags = tags | uniq | sort_natural %}
+{%- assign tags = tags | uniq | sort_natural -%}
+{%- assign cooks = recipes | map: "author" | compact | uniq | sort_natural %}
 <h1 class="tagline">{% include tagline.html %}</h1>
 
-<div class="filters no-print">
-  <input type="search" id="search" placeholder="{{ language.search }}" aria-label="{{ language.search }}">
-  <button type="button" id="random-recipe" class="random">{{ language.random }}</button>
+<div class="random-wrap no-print">
+  <button type="button" id="random-recipe" class="random">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="8" cy="8" r="1.6"/><circle cx="16" cy="8" r="1.6"/><circle cx="12" cy="12" r="1.6"/>
+      <circle cx="8" cy="16" r="1.6"/><circle cx="16" cy="16" r="1.6"/>
+    </svg>
+    <span>{{ language.random }}</span>
+  </button>
 </div>
 
-<div class="chips no-print" id="filter-tags">
-  <button type="button" class="tag" data-tag="" aria-pressed="true">{{ language.all_tags }}</button>
-  {%- for tag in tags %}
-  <button type="button" class="tag" data-tag="{{ tag | escape }}" aria-pressed="false">{{ tag }}</button>
-  {%- endfor %}
+<div class="filters no-print">
+  <div class="filter-row" role="group" aria-labelledby="label-tag">
+    <span class="filter-label" id="label-tag">{{ language.tags_label }}</span>
+    <div class="chips" data-filter="tag">
+      <button type="button" class="tag" data-value="" aria-pressed="true">{{ language.all_tags }}</button>
+      {%- for tag in tags %}
+      <button type="button" class="tag" data-value="{{ tag | escape }}" aria-pressed="false">{{ tag }}</button>
+      {%- endfor %}
+    </div>
+  </div>
+  <div class="filter-row" role="group" aria-labelledby="label-cook">
+    <span class="filter-label" id="label-cook">{{ language.cooks_label }}</span>
+    <div class="chips" data-filter="cook">
+      <button type="button" class="tag" data-value="" aria-pressed="true">{{ language.all_cooks }}</button>
+      {%- for cook in cooks %}
+      <button type="button" class="tag" data-value="{{ cook | escape }}" aria-pressed="false">{{ cook }}</button>
+      {%- endfor %}
+    </div>
+  </div>
 </div>
 
 <ul class="cards" id="recipe-list">

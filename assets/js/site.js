@@ -142,43 +142,42 @@
   });
 })();
 
-// Home page: search and filter the recipe list, and open a random recipe.
+// Home page: filter the recipe list by tag and by cook, and open a random recipe.
 (function () {
   const list = document.getElementById('recipe-list');
   if (!list) return;
-  const search = document.getElementById('search');
-  const chips = [...document.querySelectorAll('#filter-tags [data-tag]')];
+  const rows = [...document.querySelectorAll('[data-filter]')];
   const random = document.getElementById('random-recipe');
   const noResults = document.getElementById('no-results');
-  let tag = '';
-
-  // Lowercase and drop accents so searches ignore case and diacritics.
-  const normalize = (s) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+  const active = { tag: '', cook: '' };
 
   const items = Array.from(list.children, (li) => ({
     li,
-    text: normalize(li.dataset.text),
-    tags: li.dataset.tags.toLowerCase().split(','),
+    tag: li.dataset.tags.toLowerCase().split(','),
+    cook: [li.dataset.cook.toLowerCase()],
   }));
 
   function apply() {
-    const words = normalize(search.value).split(/\s+/).filter(Boolean);
     let shown = 0;
     items.forEach((item) => {
-      const match = words.every((w) => item.text.includes(w))
-        && (!tag || item.tags.includes(tag));
+      const match = Object.keys(active).every((key) => !active[key] || item[key].includes(active[key]));
       item.li.hidden = !match;
       if (match) shown++;
     });
-    chips.forEach((chip) => chip.setAttribute('aria-pressed', chip.dataset.tag.toLowerCase() === tag));
+    rows.forEach((row) => row.querySelectorAll('[data-value]').forEach((chip) => {
+      chip.setAttribute('aria-pressed', chip.dataset.value.toLowerCase() === active[row.dataset.filter]);
+    }));
     noResults.hidden = shown > 0;
     random.disabled = shown === 0;
   }
 
-  // Pressing the active chip again goes back to all recipes.
-  chips.forEach((chip) => chip.addEventListener('click', () => {
-    const value = chip.dataset.tag.toLowerCase();
-    tag = value === tag ? '' : value;
+  // Pressing the active chip again clears that row.
+  rows.forEach((row) => row.addEventListener('click', (e) => {
+    const chip = e.target.closest('[data-value]');
+    if (!chip) return;
+    const key = row.dataset.filter;
+    const value = chip.dataset.value.toLowerCase();
+    active[key] = value === active[key] ? '' : value;
     apply();
   }));
 
@@ -189,14 +188,15 @@
     location.href = shown[Math.floor(Math.random() * shown.length)].li.querySelector('a').href;
   });
 
-  // Allow links like /en/?tag=soup or /en/?q=lentils.
+  // Allow links like /en/?tag=soup or /en/?cook=Anthoula.
   const params = new URLSearchParams(location.search);
-  if (params.has('q')) search.value = params.get('q');
-  if (params.has('tag')) {
-    const wanted = params.get('tag').toLowerCase();
-    if (chips.some((chip) => chip.dataset.tag.toLowerCase() === wanted)) tag = wanted;
-  }
+  rows.forEach((row) => {
+    const key = row.dataset.filter;
+    const wanted = (params.get(key) || '').toLowerCase();
+    if (wanted && [...row.querySelectorAll('[data-value]')].some((chip) => chip.dataset.value.toLowerCase() === wanted)) {
+      active[key] = wanted;
+    }
+  });
 
-  search.addEventListener('input', apply);
   apply();
 })();

@@ -8,9 +8,11 @@
   fagaki: Φαγάκι
   language: Γλώσσα
   dark_mode: "Σκούρο θέμα"
-  search: Αναζήτηση με όνομα, υλικό ή μάγειρα
-  all_tags: Όλες οι ετικέτες
-  no_results: Καμία συνταγή δεν ταιριάζει με την αναζήτησή σας.
+  tags_label: "Ετικέτες"
+  all_tags: "Όλες"
+  cooks_label: "Μάγειρες"
+  all_cooks: "Όλοι"
+  no_results: "Καμία συνταγή δεν ταιριάζει με αυτά τα φίλτρα."
   by: από
   original: "Αρχική συνταγή:"
   ingredients: Υλικά
@@ -27,9 +29,11 @@
   fagaki: Little dish
   language: Language
   dark_mode: "Dark mode"
-  search: Search by name, ingredient or cook
-  all_tags: All tags
-  no_results: No recipes match your search.
+  tags_label: "Tags"
+  all_tags: "All"
+  cooks_label: "Cooks"
+  all_cooks: "All"
+  no_results: "No recipes match these filters."
   by: by
   original: "Original recipe:"
   ingredients: Ingredients
@@ -46,9 +50,11 @@
   fagaki: Petit plat
   language: Langue
   dark_mode: "Mode sombre"
-  search: Rechercher par nom, ingrédient ou cuisinier
-  all_tags: Toutes les étiquettes
-  no_results: Aucune recette ne correspond à votre recherche.
+  tags_label: "Étiquettes"
+  all_tags: "Toutes"
+  cooks_label: "Cuisiniers"
+  all_cooks: "Tous"
+  no_results: "Aucune recette ne correspond à ces filtres."
   by: par
   original: "Recette originale :"
   ingredients: Ingrédients
@@ -65,9 +71,11 @@
   fagaki: Kleines Gericht
   language: Sprache
   dark_mode: "Dunkelmodus"
-  search: Suche nach Name, Zutat oder Koch
-  all_tags: Alle Schlagwörter
-  no_results: Keine passenden Rezepte gefunden.
+  tags_label: "Schlagwörter"
+  all_tags: "Alle"
+  cooks_label: "Köche"
+  all_cooks: "Alle"
+  no_results: "Keine Rezepte passen zu diesen Filtern."
   by: von
   original: "Originalrezept:"
   ingredients: Zutaten
@@ -84,9 +92,11 @@
   fagaki: Piattino
   language: Lingua
   dark_mode: "Modalità scura"
-  search: Cerca per nome, ingrediente o cuoco
-  all_tags: Tutte le etichette
-  no_results: Nessuna ricetta corrisponde alla ricerca.
+  tags_label: "Etichette"
+  all_tags: "Tutte"
+  cooks_label: "Cuochi"
+  all_cooks: "Tutti"
+  no_results: "Nessuna ricetta corrisponde a questi filtri."
   by: di
   original: "Ricetta originale:"
   ingredients: Ingredienti
@@ -103,9 +113,11 @@
   fagaki: Comidita
   language: Idioma
   dark_mode: "Modo oscuro"
-  search: Buscar por nombre, ingrediente o cocinero
-  all_tags: Todas las etiquetas
-  no_results: Ninguna receta coincide con tu búsqueda.
+  tags_label: "Etiquetas"
+  all_tags: "Todas"
+  cooks_label: "Cocineros"
+  all_cooks: "Todos"
+  no_results: "Ninguna receta coincide con estos filtros."
   by: de
   original: "Receta original:"
   ingredients: Ingredientes
@@ -122,9 +134,11 @@
   fagaki: Comidinha
   language: Idioma
   dark_mode: "Modo escuro"
-  search: Pesquisar por nome, ingrediente ou cozinheiro
-  all_tags: Todas as etiquetas
-  no_results: Nenhuma receita corresponde à sua pesquisa.
+  tags_label: "Etiquetas"
+  all_tags: "Todas"
+  cooks_label: "Cozinheiros"
+  all_cooks: "Todos"
+  no_results: "Nenhuma receita corresponde a estes filtros."
   by: por
   original: "Receita original:"
   ingredients: Ingredientes
@@ -142,9 +156,11 @@
   fagaki: غذای خانگی
   language: زبان
   dark_mode: "حالت تیره"
-  search: جستجو بر اساس نام، مواد یا آشپز
-  all_tags: همه برچسب‌ها
-  no_results: هیچ دستور پختی با جستجوی شما پیدا نشد.
+  tags_label: "برچسب‌ها"
+  all_tags: "همه"
+  cooks_label: "آشپزها"
+  all_cooks: "همه"
+  no_results: "هیچ دستور پختی با این فیلترها پیدا نشد."
   by: از
   original: "دستور پخت اصلی:"
   ingredients: مواد لازم
