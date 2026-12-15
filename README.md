@@ -18,7 +18,7 @@ The whole site exists in every language listed in [_data/languages.yml](_data/la
 
 `https://fagaki.github.io/` sends visitors to `/el/`, or to the language they last picked in the menu. The language menu in the header opens the same page in another language.
 
-Each entry in [_data/languages.yml](_data/languages.yml) holds the language code (also the URL prefix and the `_recipes/` folder name), its own name, all interface texts, and `fagaki`: the word "Φαγάκι" in that language. The home page heading is built from the `fagaki` words of all languages. Farsi has `dir: rtl`, so its pages read right to left.
+Each entry in [_data/languages.yml](_data/languages.yml) holds the language code (also the URL prefix and the `_recipes/` folder name), its own name, all interface texts, `fagaki` (the word "Φαγάκι" in that language; every home page shows all of them, separated by dashes) and `tagline` (the line under them on that language's home page). Farsi has `dir: rtl`, so its pages read right to left.
 
 ### Add a language
 
@@ -92,9 +92,8 @@ Then open http://localhost:4000.
 
 ```
 _config.yml            site settings (default language: el)
-_data/languages.yml    languages, interface texts, "fagaki" words
+_data/languages.yml    languages, interface texts, "fagaki" words, taglines
 _layouts/              default (header, menu, footer), home, recipe
-_includes/tagline.html the multilingual home page heading
 _includes/recipe-card.html  one recipe card (home page, related recipes)
 _recipes/<code>/       one folder of recipes per language
 <code>/index.html      one home page per language

@@ -1,11 +1,13 @@
 # Site languages, in menu order.
 # code: ISO 639-1 code, also the URL prefix and the folder name in _recipes/ · name: the language's own name
-# dir: rtl for right-to-left scripts (default ltr) · fagaki: the word "Φαγάκι" in that language (home page line)
+# dir: rtl for right-to-left scripts (default ltr) · fagaki: the word "Φαγάκι" in that language (all of them shown on every home page)
+# tagline: the line under it on that language's home page
 # The other keys are the interface texts in that language.
 - code: el
   name: Ελληνικά
   title: Φαγάκι
   fagaki: Φαγάκι
+  tagline: "Σπιτικές συνταγές, από χέρι σε χέρι..."
   language: Γλώσσα
   dark_mode: "Σκούρο θέμα"
   tags_label: "Ετικέτες"
@@ -27,6 +29,7 @@
   name: English
   title: Fagaki
   fagaki: Little dish
+  tagline: "Home recipes, passed from hand to hand..."
   language: Language
   dark_mode: "Dark mode"
   tags_label: "Tags"
@@ -48,6 +51,7 @@
   name: Français
   title: Fagaki
   fagaki: Petit plat
+  tagline: "Des recettes maison, de main en main..."
   language: Langue
   dark_mode: "Mode sombre"
   tags_label: "Étiquettes"
@@ -56,11 +60,11 @@
   all_cooks: "Tous"
   no_results: "Aucune recette ne correspond à ces filtres."
   by: par
-  original: "Recette originale :"
+  original: "Recette originale :"
   ingredients: Ingrédients
   method: Préparation
   reset: Réinitialiser
-  random: "Qu'est-ce que je cuisine aujourd'hui ?"
+  random: "Que cuisiner aujourd'hui ?"
   keep_awake: "Garder l'écran allumé"
   related: "À découvrir aussi"
   recipes_license: Recettes © leurs auteurs, sous licence
@@ -69,6 +73,7 @@
   name: Deutsch
   title: Fagaki
   fagaki: Kleines Gericht
+  tagline: "Hausrezepte, von Hand zu Hand..."
   language: Sprache
   dark_mode: "Dunkelmodus"
   tags_label: "Schlagwörter"
@@ -84,12 +89,13 @@
   random: "Was koche ich heute?"
   keep_awake: "Bildschirm anlassen"
   related: "Das könnte dir auch schmecken"
-  recipes_license: Rezepte © ihre Autorinnen und Autoren, lizenziert unter
+  recipes_license: Rezepte © bei ihren Autorinnen und Autoren, lizenziert unter
   code_license: Website-Code
 - code: it
   name: Italiano
   title: Fagaki
   fagaki: Piattino
+  tagline: "Ricette di casa, di mano in mano..."
   language: Lingua
   dark_mode: "Modalità scura"
   tags_label: "Etichette"
@@ -111,6 +117,7 @@
   name: Español
   title: Fagaki
   fagaki: Comidita
+  tagline: "Recetas caseras, de mano en mano..."
   language: Idioma
   dark_mode: "Modo oscuro"
   tags_label: "Etiquetas"
@@ -132,6 +139,7 @@
   name: Português
   title: Fagaki
   fagaki: Comidinha
+  tagline: "Receitas caseiras, de mão em mão..."
   language: Idioma
   dark_mode: "Modo escuro"
   tags_label: "Etiquetas"
@@ -144,9 +152,9 @@
   ingredients: Ingredientes
   method: Preparação
   reset: Limpar
-  random: "O que cozinho hoje?"
+  random: "O que vou cozinhar hoje?"
   keep_awake: "Manter o ecrã ligado"
-  related: "Também pode gostar de"
+  related: "Talvez também goste de"
   recipes_license: Receitas © dos seus autores, com licença
   code_license: Código do site
 - code: fa
@@ -154,6 +162,7 @@
   name: فارسی
   title: فاگاکی
   fagaki: غذای خانگی
+  tagline: "دستور پخت‌های خانگی، دست به دست..."
   language: زبان
   dark_mode: "حالت تیره"
   tags_label: "برچسب‌ها"

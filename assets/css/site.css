@@ -134,7 +134,18 @@ button:disabled { opacity: 0.5; cursor: default; border-color: var(--border); }
 h1, h2 { font-family: var(--serif); }
 h1 { line-height: 1.2; margin: 1.5rem 0 0.5rem; font-size: 2.25rem; }
 h2 { margin-top: 2rem; font-size: 1.375rem; }
-h1.tagline { font-size: 1.375rem; font-weight: 400; color: var(--muted); }
+/* Home page heading: "Fagaki" in every language, then the tagline as a subtitle. */
+h1.fagaki { font-size: 1.5rem; font-weight: 600; line-height: 1.4; }
+@media (max-width: 30rem) { h1.fagaki { font-size: 1.25rem; } }
+.subtitle {
+  margin: 0.35rem 0 0;
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  font-style: italic;
+  color: var(--muted);
+}
+
+:lang(fa) .subtitle, .fagaki bdi:lang(fa) { font-family: system-ui, sans-serif; font-style: normal; }
 
 /* Serif fonts have no Persian letters: keep the system font there. */
 :lang(fa) :is(h1, h2, .site-title, .card-title) { font-family: inherit; }
@@ -305,6 +316,16 @@ a.tag:hover { color: var(--accent); }
 .steps li { margin-bottom: 0.6rem; padding-inline-start: 0.3rem; }
 .steps li::marker { color: var(--accent); font-weight: 700; }
 .steps ol:lang(fa) { list-style-type: persian; }
+
+/* The closing wish after the steps ("Καλή όρεξη!") */
+.steps ol + p {
+  margin-top: 1.25rem;
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  font-style: italic;
+  color: var(--muted);
+}
+.steps ol + p:lang(fa) { font-family: inherit; font-style: normal; }
 
 /* Tap a step to mark it done. */
 .steps li[role="checkbox"] { cursor: pointer; border-radius: 4px; }

@@ -13,8 +13,6 @@ layout: default
     {% for tag in page.tags %}<a class="tag" href="{{ home }}?tag={{ tag | url_encode }}">{{ tag }}</a>{% endfor %}
   </p>
 
-  <label class="wake-lock no-print" hidden><input type="checkbox" id="wake-lock"> {{ language.keep_awake }}</label>
-
   {% if page.translated_from %}
   {% assign original = site.data.languages | where: "code", page.translated_from | first %}
   <p class="note">
@@ -22,6 +20,8 @@ layout: default
     <a href="{{ '/' | append: page.translated_from | append: '/' | append: page.slug | append: '.html' | relative_url }}" lang="{{ original.code }}">{{ original.name }}</a>
   </p>
   {% endif %}
+
+  <label class="wake-lock no-print" hidden><input type="checkbox" id="wake-lock"> {{ language.keep_awake }}</label>
 
   {% if page.ingredients %}
   <h2>{{ language.ingredients }}</h2>

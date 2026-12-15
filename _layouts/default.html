@@ -22,8 +22,7 @@
 {%- if page.ingredients -%}
   {%- assign description = page.ingredients | join: ", " | truncate: 160 -%}
 {%- else -%}
-  {%- capture tagline %}{% include tagline.html %}{% endcapture -%}
-  {%- assign description = tagline | strip_html | normalize_whitespace -%}
+  {%- assign description = language.tagline -%}
 {%- endif %}
 <html lang="{{ language.code }}" dir="{{ language.dir | default: "ltr" }}">
 <head>
