@@ -1,5 +1,5 @@
 ---
-title: Vitela estufada em tomate
+title: Vitela estufada com tomate
 author: Anthoula
 tags: [carne, vitela]
 translated_from: el
@@ -17,4 +17,4 @@ ingredients:
 4. Destapar e ver se está cozida e se a água evaporou, de modo a ficar só com o molho. Está pronta a servir.
 5. Servir com arroz pilaf, com quinoa, com massa, com batatas fritas ou com puré.
 
-Bom trabalho e bom apetite!
+Bons cozinhados e bom apetite!

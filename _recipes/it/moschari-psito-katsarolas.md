@@ -18,6 +18,6 @@ ingredients:
 3. Poi, dopo aver tagliato le patate e le zucchine, rosolare anche queste.
 4. Aggiungere la cipolla tagliata a metà, le carote tagliate a rondelle, il sedano, il sale, il pepe e limone a piacere.
 5. Aggiungere anche l'acqua necessaria, chiudere la pentola e lasciar cuocere a fuoco basso per circa un'ora.
-6. Trascorso il tempo, spegnere e aprire per vedere se serve ancora qualcosa.
+6. Trascorso il tempo, spegnere il fuoco e aprire la pentola per vedere se serve ancora qualcosa.
 
 Buona riuscita e buon appetito!

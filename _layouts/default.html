@@ -69,6 +69,12 @@
         </select>
       </label>
     </div>
+    {%- comment -%} "Fagaki" in every language, as a tiny ribbon under the title. {%- endcomment %}
+    <p class="site-words">
+      {%- for l in site.data.languages %}
+      <bdi lang="{{ l.code }}" dir="{{ l.dir | default: 'ltr' }}">{{ l.fagaki }}</bdi>{% unless forloop.last %} -{% endunless %}
+      {%- endfor %}
+    </p>
   </header>
 
   <main>

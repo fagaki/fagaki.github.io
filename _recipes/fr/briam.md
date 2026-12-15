@@ -14,7 +14,7 @@ ingredients:
   - Concentré de tomate ou tomate râpée
 ---
 
-1. Éplucher les pommes de terre, préparer les aubergines ou les courgettes et couper le tout en dés dans le plat à four.
+1. Éplucher les pommes de terre, préparer les aubergines et les courgettes et couper le tout en dés dans le plat à four.
 2. Couper ensuite en rondelles l'oignon, le poivron rouge et l'ail.
 3. Hacher l'aneth et le persil, puis ajouter le sel, le poivre, l'huile et la tomate ou le concentré de tomate.
 4. Mélanger le tout et ajouter un peu d'eau seulement, car les aubergines rendent elles aussi du liquide.

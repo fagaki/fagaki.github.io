@@ -77,14 +77,31 @@ button:disabled { opacity: 0.5; cursor: default; border-color: var(--border); }
 }
 
 /* Header and footer */
+/* Title and tools on one row, the multilingual ribbon under both. */
 .site-header {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 0.75rem;
   align-items: center;
-  justify-content: space-between;
-  padding: 1rem 0;
+  padding: 1rem 0 0.7rem;
   border-bottom: 1px solid var(--border);
+}
+
+.site-words {
+  grid-column: 1 / -1;
+  margin: 0.45rem 0 0;
+  font-size: 0.6875rem;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.site-words bdi { white-space: nowrap; }
+
+/* Wide screens: one line, the words and dashes spread evenly across the header.
+   Flex (not text-align: justify) keeps two-word names like "Little dish" together. */
+@media (min-width: 40rem) {
+  .site-words { display: flex; justify-content: space-between; }
 }
 
 .site-title {
@@ -134,18 +151,16 @@ button:disabled { opacity: 0.5; cursor: default; border-color: var(--border); }
 h1, h2 { font-family: var(--serif); }
 h1 { line-height: 1.2; margin: 1.5rem 0 0.5rem; font-size: 2.25rem; }
 h2 { margin-top: 2rem; font-size: 1.375rem; }
-/* Home page heading: "Fagaki" in every language, then the tagline as a subtitle. */
-h1.fagaki { font-size: 1.5rem; font-weight: 600; line-height: 1.4; }
-@media (max-width: 30rem) { h1.fagaki { font-size: 1.25rem; } }
-.subtitle {
-  margin: 0.35rem 0 0;
-  font-family: var(--serif);
-  font-size: 1.125rem;
+/* Home page heading: the tagline, set as a subtitle. */
+h1.subtitle {
+  margin: 1.5rem 0 0;
+  font-size: 1.375rem;
+  font-weight: 400;
   font-style: italic;
   color: var(--muted);
 }
 
-:lang(fa) .subtitle, .fagaki bdi:lang(fa) { font-family: system-ui, sans-serif; font-style: normal; }
+:lang(fa) .subtitle { font-family: system-ui, sans-serif; font-style: normal; }
 
 /* Serif fonts have no Persian letters: keep the system font there. */
 :lang(fa) :is(h1, h2, .site-title, .card-title) { font-family: inherit; }

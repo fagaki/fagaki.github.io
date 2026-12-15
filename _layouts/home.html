@@ -9,13 +9,7 @@ layout: default
 {%- for recipe in recipes -%}{%- if recipe.tags -%}{%- assign tags = tags | concat: recipe.tags -%}{%- endif -%}{%- endfor -%}
 {%- assign tags = tags | uniq | sort_natural -%}
 {%- assign cooks = recipes | map: "author" | compact | uniq | sort_natural %}
-{%- comment -%} "Fagaki" in every language, then this language's tagline as a subtitle. {%- endcomment %}
-<h1 class="fagaki">
-  {%- for l in site.data.languages %}
-  <bdi lang="{{ l.code }}" dir="{{ l.dir | default: 'ltr' }}">{{ l.fagaki }}</bdi>{% unless forloop.last %} -{% endunless %}
-  {%- endfor %}
-</h1>
-<p class="subtitle">{{ language.tagline }}</p>
+<h1 class="subtitle">{{ language.tagline }}</h1>
 
 <div class="random-wrap no-print">
   <button type="button" id="random-recipe" class="random">

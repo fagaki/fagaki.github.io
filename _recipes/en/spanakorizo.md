@@ -10,6 +10,7 @@ ingredients:
   - Salt, pepper
   - Oil
   - Tomato paste, if you want it red
+  - Lemon, if you want it white
 ---
 
 1. Wash the vegetables and cut them into small pieces.

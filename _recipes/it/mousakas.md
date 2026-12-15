@@ -16,7 +16,7 @@ ingredients:
 2. Lavare le patate e le verdure e tagliarle a fette. Io la moussaka la faccio solo con patate e melanzane: mi sembra più gustosa.
 3. Metterle nello scolapasta perché perdano l'acqua.
 4. Scaldare la padella o la friggitrice, friggerle brevemente e rimetterle nello scolapasta perché perdano l'olio assorbito in frittura.
-5. Prendere una teglia della misura adatta, ungerla e disporre a strati prima le patate, poi le melanzane, la carne macinata, di nuovo melanzane e patate, e per ultima stendere la besciamella.
+5. Prendere una teglia della misura adatta, ungerla e disporre a strati prima le patate, poi le melanzane, la carne macinata, di nuovo melanzane e patate, e infine stendere sopra la besciamella.
 6. Se la besciamella è comprata già pronta, non serve altro. Se la si prepara in casa, aggiungere anche le uova.
 7. Cuocere in forno preriscaldato per tre quarti d'ora.
 

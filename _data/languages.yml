@@ -1,7 +1,7 @@
 # Site languages, in menu order.
 # code: ISO 639-1 code, also the URL prefix and the folder name in _recipes/ · name: the language's own name
-# dir: rtl for right-to-left scripts (default ltr) · fagaki: the word "Φαγάκι" in that language (all of them shown on every home page)
-# tagline: the line under it on that language's home page
+# dir: rtl for right-to-left scripts (default ltr) · fagaki: the word "Φαγάκι" in that language (all of them shown under the site title)
+# tagline: the heading of that language's home page
 # The other keys are the interface texts in that language.
 - code: el
   name: Ελληνικά

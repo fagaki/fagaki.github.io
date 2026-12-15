@@ -14,7 +14,7 @@ ingredients:
   - Concentrato di pomodoro o pomodoro grattugiato
 ---
 
-1. Pulire le patate e le melanzane o le zucchine e tagliarle a cubetti nella teglia.
+1. Pulire le patate, le melanzane e le zucchine e tagliarle a cubetti nella teglia.
 2. Poi tagliare a rondelle la cipolla, il peperone rosso e l'aglio.
 3. Tritare l'aneto e il prezzemolo e aggiungere sale, pepe, olio e il pomodoro o il concentrato.
 4. Mescolare tutto insieme e aggiungere solo un po' d'acqua, perché anche le melanzane rilasciano liquidi.

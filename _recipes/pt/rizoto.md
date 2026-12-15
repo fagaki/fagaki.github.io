@@ -11,7 +11,7 @@ ingredients:
   - Um pouco de cenoura
 ---
 
-1. Levar o tacho com um pouco de azeite a lume brando e, quando aquecer, juntar o arroz e o sal e mexer durante um pouco para saltear o arroz.
+1. Levar o tacho com um pouco de azeite a lume brando e, quando aquecer, juntar o arroz e o sal e mexer um pouco para saltear o arroz.
 2. Entretanto, ter fervida a água necessária e, num tachinho à parte, ter cozido as ervilhas e a cenoura.
 3. Deitar no tacho umas gotas de limão e um pouco de tomilho e ir juntando, aos poucos, a água a ferver.
 4. Cobrir o tacho com um pano de cozinha e pôr a tampa por cima. Deixar cozer durante 5 minutos em lume brando e retirar do lume.

@@ -22,4 +22,4 @@ ingredients:
 9. Prélever ensuite un peu de bouillon de la casserole, encore chaud, et le verser sur l'œuf. Battre un peu, puis verser le tout dans la casserole.
 10. Remuer, couvrir la casserole et laisser l'œuf cuire un peu. Peu après, c'est prêt à servir.
 
-Bon appétit avec l'un de nos meilleurs plats !
+Bon appétit : c'est l'un de nos meilleurs plats !

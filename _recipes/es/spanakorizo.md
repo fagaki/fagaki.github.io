@@ -10,6 +10,7 @@ ingredients:
   - Sal, pimienta
   - Aceite
   - Concentrado de tomate, si se quiere rojo
+  - Limón, si se quiere blanco
 ---
 
 1. Lavar las verduras y cortarlas en trocitos.

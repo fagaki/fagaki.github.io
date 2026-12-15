@@ -20,4 +20,4 @@ ingredients:
 6. Retirar do lume e servir passado um pouco.
 7. Se quiser o caldo mais espesso, retirar duas batatas e esmagá-las com um garfo; assim o caldo engrossa.
 
-Bom trabalho!
+Bons cozinhados!

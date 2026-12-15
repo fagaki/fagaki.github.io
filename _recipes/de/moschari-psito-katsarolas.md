@@ -1,5 +1,5 @@
 ---
-title: Geschmortes Rindfleisch aus dem Topf
+title: Geschmortes Rindfleisch
 author: Anthoula
 tags: [Fleisch, Rindfleisch]
 translated_from: el

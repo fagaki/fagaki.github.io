@@ -10,6 +10,7 @@ ingredients:
   - Sal, pimenta
   - Azeite
   - Concentrado de tomate, se o quiser vermelho
+  - Limão, se o quiser branco
 ---
 
 1. Lavar os legumes e cortá-los em pedacinhos.

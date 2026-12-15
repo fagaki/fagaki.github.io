@@ -14,7 +14,7 @@ ingredients:
   - Concentrado de tomate ou tomate ralado
 ---
 
-1. Descascar as batatas e arranjar as beringelas ou as curgetes e cortar tudo em cubos para dentro do tabuleiro.
+1. Descascar as batatas, arranjar as beringelas e as curgetes e cortar tudo em cubos para dentro do tabuleiro.
 2. Depois cortar às rodelas a cebola, o pimento vermelho e o alho.
 3. Picar o endro e a salsa e juntar sal, pimenta, azeite e o tomate ou o concentrado de tomate.
 4. Misturar tudo e juntar um pouco de água, porque as beringelas também largam líquido.

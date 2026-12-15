@@ -14,7 +14,7 @@ ingredients:
   - Tomatenmark oder geriebene Tomate
 ---
 
-1. Die Kartoffeln schälen, die Auberginen oder Zucchini putzen und alles in Würfeln in die Ofenform schneiden.
+1. Die Kartoffeln schälen, die Auberginen und Zucchini putzen, alles würfeln und in die Ofenform geben.
 2. Dann Zwiebel, rote Paprika und Knoblauch in Scheiben schneiden.
 3. Dill und Petersilie hacken und Salz, Pfeffer, Öl und die Tomate oder das Tomatenmark dazugeben.
 4. Alles miteinander vermengen und nur wenig Wasser dazugießen, denn auch die Auberginen geben Flüssigkeit ab.

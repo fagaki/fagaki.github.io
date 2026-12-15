@@ -1,7 +1,7 @@
 ---
 title: Fricasé
 author: Anthoula
-tags: [carne, avgolemono]
+tags: [carne, avgolémono]
 translated_from: el
 ingredients:
   - Carne en raciones
@@ -20,7 +20,7 @@ ingredients:
 5. Después añadir la carne, la sal, la pimienta y el agua necesaria. Tapar la olla y dejar cocer el tiempo que haga falta, según la carne.
 6. A continuación destapar y preparar la salsa de huevo y limón. Batir primero la clara con un poco de agua, luego añadir la yema y seguir batiendo. Añadir el limón y la cucharada sopera de harina para que espese el guiso.
 7. Echar un poco de caldo de la olla en el huevo y verterlo todo en la olla. No remover; solo mover la olla de un lado a otro para que el huevo llegue a todo el guiso.
-8. Poner la tapa y dejar un poco para que cuaje el huevo. Ya está listo para servir.
+8. Poner la tapa y dejar un poco para que se haga el huevo. Ya está listo para servir.
 9. El fricasé se puede hacer con cabrito, cerdo o pollo.
 
 ¡Buen provecho!

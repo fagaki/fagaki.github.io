@@ -18,7 +18,7 @@ The whole site exists in every language listed in [_data/languages.yml](_data/la
 
 `https://fagaki.github.io/` sends visitors to `/el/`, or to the language they last picked in the menu. The language menu in the header opens the same page in another language.
 
-Each entry in [_data/languages.yml](_data/languages.yml) holds the language code (also the URL prefix and the `_recipes/` folder name), its own name, all interface texts, `fagaki` (the word "Φαγάκι" in that language; every home page shows all of them, separated by dashes) and `tagline` (the line under them on that language's home page). Farsi has `dir: rtl`, so its pages read right to left.
+Each entry in [_data/languages.yml](_data/languages.yml) holds the language code (also the URL prefix and the `_recipes/` folder name), its own name, all interface texts, `fagaki` (the word "Φαγάκι" in that language; all of them are shown under the site title on every page, separated by dashes) and `tagline` (the heading of that language's home page). Farsi has `dir: rtl`, so its pages read right to left.
 
 ### Add a language
 

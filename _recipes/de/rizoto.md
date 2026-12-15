@@ -12,7 +12,7 @@ ingredients:
 ---
 
 1. Den Topf mit etwas Öl bei schwacher Hitze aufsetzen und, sobald es heiß ist, Reis und Salz hineingeben und kurz rühren, damit der Reis angedünstet wird.
-2. Inzwischen die entsprechende Menge Wasser aufkochen und in einem kleinen Stieltopf die Erbsen und die Karotte kochen.
+2. Inzwischen die nötige Menge Wasser aufkochen und in einem kleinen Stieltopf die Erbsen und die Karotte kochen.
 3. Einige Tropfen Zitronensaft und etwas Thymian in den Topf geben und nach und nach das kochende Wasser dazugießen.
 4. Ein Geschirrtuch über den Topf legen und den Deckel daraufsetzen. 5 Minuten bei schwacher Hitze kochen lassen und dann vom Herd nehmen.
 5. Kurz öffnen und die Erbsen und die Karotte dazugeben, nachdem man ihr Kochwasser abgegossen hat.

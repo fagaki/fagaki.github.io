@@ -20,4 +20,4 @@ ingredients:
 6. Se o bechamel for comprado já pronto, não precisa de mais nada. Se for feito em casa, juntar-lhe também ovos.
 7. Levar ao forno pré-aquecido durante três quartos de hora.
 
-Bom trabalho e bom apetite!
+Bons cozinhados e bom apetite!

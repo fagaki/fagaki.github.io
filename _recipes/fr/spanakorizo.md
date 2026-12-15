@@ -10,6 +10,7 @@ ingredients:
   - Sel, poivre
   - Huile
   - Concentré de tomate, si on veut le faire rouge
+  - Citron, si on le veut blanc
 ---
 
 1. Laver les légumes et les couper en petits morceaux.

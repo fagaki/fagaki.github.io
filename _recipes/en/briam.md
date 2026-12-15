@@ -14,7 +14,7 @@ ingredients:
   - Tomato paste or grated tomato
 ---
 
-1. Peel the potatoes and prepare the aubergines or the courgettes, and cut them into cubes in the baking tray.
+1. Peel the potatoes, trim the aubergines and the courgettes and cut them into cubes, straight into the baking tray.
 2. Next, slice the onion, the red pepper and the garlic into rounds.
 3. Chop the dill and the parsley and add salt, pepper, oil and the tomato or the tomato paste.
 4. Mix everything together and add a little water, since the aubergines also release liquid.

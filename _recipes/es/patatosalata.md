@@ -16,6 +16,6 @@ ingredients:
 2. En cuanto estén cocidas, sacarlas y pelarlas.
 3. Cortarlas en dados dentro de una ensaladera y añadir la zanahoria rallada, la cebolla y la lechuga, lo que queramos de todo ello.
 4. Añadir sal, pimienta, aceite y vinagre y mezclar bien.
-5. Queda una bonita ensalada multicolor que acompaña pescado frito, hamburguesas, pollo y lo que queramos.
+5. Queda una bonita ensalada multicolor que acompaña al pescado frito, las hamburguesas, el pollo y cualquier otra cosa que queramos.
 
 ¡Buen provecho!
