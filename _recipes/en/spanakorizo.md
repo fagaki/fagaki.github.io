@@ -5,7 +5,7 @@ tags: [rice, vegetables]
 translated_from: el
 ingredients:
   - Spinach (and other greens if you like)
-  - Onion, dill, parsley
+  - Spring onion, dill, parsley
   - Rice
   - Salt, pepper
   - Oil

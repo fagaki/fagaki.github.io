@@ -5,7 +5,7 @@ tags: [Reis, Gemüse]
 translated_from: el
 ingredients:
   - Spinat (und anderes Blattgemüse, wenn man möchte)
-  - Zwiebel, Dill, Petersilie
+  - Frühlingszwiebel, Dill, Petersilie
   - Reis
   - Salz, Pfeffer
   - Öl

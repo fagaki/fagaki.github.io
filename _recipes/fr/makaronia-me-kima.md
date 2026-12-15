@@ -17,7 +17,7 @@ ingredients:
 2. Ajouter d'abord l'oignon, finement haché au robot ou au couteau, puis l'aneth et le persil. Les faire revenir brièvement, puis ajouter la viande hachée.
 3. Faire revenir le tout avec le sel et le poivre. Une fois revenu, ajouter le concentré de tomate, la cannelle et la quantité d'eau nécessaire.
 4. Laisser cuire 20 minutes à l'autocuiseur.
-5. Quand il a refroidi et que l'on ouvre l'autocuiseur, s'il reste de l'eau, laisser sans couvercle pour la faire réduire jusqu'à ce qu'il ne reste que l'huile.
+5. Quand il a refroidi et que l'on ouvre l'autocuiseur, s'il reste de l'eau, rallumer le feu pour la faire réduire jusqu'à ce qu'il ne reste que l'huile.
 6. Faire cuire les pâtes dans une autre casserole.
 
 Bon appétit !

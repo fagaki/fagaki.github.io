@@ -17,7 +17,7 @@ ingredients:
 2. Añadir primero la cebolla, picada fina en la picadora o a mano, y luego el eneldo y el perejil. Sofreír un poco y después añadir la carne picada.
 3. Rehogar todo junto con la sal y la pimienta. Una vez rehogado, añadir el concentrado de tomate, la canela y el agua necesaria.
 4. Dejar cocer en la olla a presión durante 20 minutos.
-5. Cuando se haya enfriado y abramos la olla, si aún queda agua, dejarla destapada hasta que se reduzca y quede solo el aceite.
+5. Cuando se haya enfriado y abramos la olla, si vemos que aún queda agua, encender de nuevo el fuego hasta que se reduzca y quede solo el aceite.
 6. En otra olla, cocer la pasta.
 
 ¡Buen provecho!

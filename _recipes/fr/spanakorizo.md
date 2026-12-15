@@ -5,7 +5,7 @@ tags: [riz, légumes]
 translated_from: el
 ingredients:
   - Épinards (et d'autres légumes verts si on veut)
-  - Oignon, aneth, persil
+  - Oignon nouveau, aneth, persil
   - Riz
   - Sel, poivre
   - Huile

@@ -17,7 +17,7 @@ ingredients:
 2. Zuerst die Zwiebel, fein gehackt im Zerkleinerer oder von Hand, dann Dill und Petersilie hineingeben. Kurz anbraten, dann das Hackfleisch dazugeben.
 3. Alles zusammen mit Salz und Pfeffer anbraten. Danach Tomatenmark, Zimt und ausreichend Wasser hinzufügen.
 4. 20 Minuten im Schnellkochtopf kochen lassen.
-5. Wenn der Schnellkochtopf abgekühlt ist und man ihn öffnet: Ist noch Wasser übrig, ohne Deckel einkochen lassen, bis nur noch das Öl bleibt.
+5. Wenn der Schnellkochtopf abgekühlt ist und man ihn öffnet: Ist noch Wasser übrig, die Herdplatte wieder einschalten und es einkochen lassen, bis nur noch das Öl bleibt.
 6. In einem anderen Topf die Nudeln kochen.
 
 Guten Appetit!

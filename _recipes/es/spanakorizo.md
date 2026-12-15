@@ -5,7 +5,7 @@ tags: [arroz, verduras]
 translated_from: el
 ingredients:
   - Espinacas (y otras verduras de hoja si se quiere)
-  - Cebolla, eneldo, perejil
+  - Cebolleta, eneldo, perejil
   - Arroz
   - Sal, pimienta
   - Aceite

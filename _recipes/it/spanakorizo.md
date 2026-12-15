@@ -5,7 +5,7 @@ tags: [riso, verdure]
 translated_from: el
 ingredients:
   - Spinaci (e altre verdure a foglia, se si vuole)
-  - Cipolla, aneto, prezzemolo
+  - Cipollotto, aneto, prezzemolo
   - Riso
   - Sale, pepe
   - Olio

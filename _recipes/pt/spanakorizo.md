@@ -5,7 +5,7 @@ tags: [arroz, legumes]
 translated_from: el
 ingredients:
   - Espinafres (e outras verduras, se quiser)
-  - Cebola, endro, salsa
+  - Cebola nova, endro, salsa
   - Arroz
   - Sal, pimenta
   - Azeite
