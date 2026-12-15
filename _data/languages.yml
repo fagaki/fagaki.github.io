@@ -7,6 +7,7 @@
   title: Φαγάκι
   fagaki: Φαγάκι
   language: Γλώσσα
+  dark_mode: "Σκούρο θέμα"
   search: Αναζήτηση με όνομα, υλικό ή μάγειρα
   all_tags: Όλες οι ετικέτες
   no_results: Καμία συνταγή δεν ταιριάζει με την αναζήτησή σας.
@@ -25,6 +26,7 @@
   title: Fagaki
   fagaki: Little dish
   language: Language
+  dark_mode: "Dark mode"
   search: Search by name, ingredient or cook
   all_tags: All tags
   no_results: No recipes match your search.
@@ -43,6 +45,7 @@
   title: Fagaki
   fagaki: Petit plat
   language: Langue
+  dark_mode: "Mode sombre"
   search: Rechercher par nom, ingrédient ou cuisinier
   all_tags: Toutes les étiquettes
   no_results: Aucune recette ne correspond à votre recherche.
@@ -61,6 +64,7 @@
   title: Fagaki
   fagaki: Kleines Gericht
   language: Sprache
+  dark_mode: "Dunkelmodus"
   search: Suche nach Name, Zutat oder Koch
   all_tags: Alle Schlagwörter
   no_results: Keine passenden Rezepte gefunden.
@@ -79,6 +83,7 @@
   title: Fagaki
   fagaki: Piattino
   language: Lingua
+  dark_mode: "Modalità scura"
   search: Cerca per nome, ingrediente o cuoco
   all_tags: Tutte le etichette
   no_results: Nessuna ricetta corrisponde alla ricerca.
@@ -97,6 +102,7 @@
   title: Fagaki
   fagaki: Comidita
   language: Idioma
+  dark_mode: "Modo oscuro"
   search: Buscar por nombre, ingrediente o cocinero
   all_tags: Todas las etiquetas
   no_results: Ninguna receta coincide con tu búsqueda.
@@ -115,6 +121,7 @@
   title: Fagaki
   fagaki: Comidinha
   language: Idioma
+  dark_mode: "Modo escuro"
   search: Pesquisar por nome, ingrediente ou cozinheiro
   all_tags: Todas as etiquetas
   no_results: Nenhuma receita corresponde à sua pesquisa.
@@ -134,6 +141,7 @@
   title: فاگاکی
   fagaki: غذای خانگی
   language: زبان
+  dark_mode: "حالت تیره"
   search: جستجو بر اساس نام، مواد یا آشپز
   all_tags: همه برچسب‌ها
   no_results: هیچ دستور پختی با جستجوی شما پیدا نشد.

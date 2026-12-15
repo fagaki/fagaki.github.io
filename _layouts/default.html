@@ -44,6 +44,10 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+  <script>
+    // Apply the light/dark choice saved by the theme button before the page is drawn.
+    try { var theme = localStorage.getItem('theme'); if (theme) document.documentElement.dataset.theme = theme; } catch (e) { /* storage blocked */ }
+  </script>
   {%- comment -%} The build time in the URL makes browsers fetch fresh files after each deploy. {%- endcomment %}
   {%- assign version = site.time | date: "%s" %}
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ version }}">
@@ -51,12 +55,21 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="site-title" href="{{ '/' | append: language.code | append: '/' | relative_url }}">{{ language.title }}</a>
-    <label class="no-print">
-      <span class="visually-hidden">{{ language.language }}</span>
-      <select id="site-lang">{{ options }}
-      </select>
-    </label>
+    <a class="site-title" href="{{ '/' | append: language.code | append: '/' | relative_url }}">
+      <img src="{{ '/assets/img/favicon.svg' | relative_url }}" alt="" width="36" height="36">
+      {{ language.title }}
+    </a>
+    <div class="header-tools no-print">
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="{{ language.dark_mode }}" title="{{ language.dark_mode }}">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      </button>
+      <label>
+        <span class="visually-hidden">{{ language.language }}</span>
+        <select id="site-lang">{{ options }}
+        </select>
+      </label>
+    </div>
   </header>
 
   <main>

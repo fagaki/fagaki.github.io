@@ -9,6 +9,31 @@
   });
 })();
 
+// Theme button: switch between light and dark. Without a choice the browser setting applies;
+// choosing the same as the browser setting forgets the choice, so the page follows it again.
+(function () {
+  const button = document.getElementById('theme-toggle');
+  if (!button) return;
+  const root = document.documentElement;
+  const systemDark = matchMedia('(prefers-color-scheme: dark)');
+  const isDark = () => (root.dataset.theme || (systemDark.matches ? 'dark' : 'light')) === 'dark';
+  const show = () => button.setAttribute('aria-pressed', isDark());
+
+  button.addEventListener('click', () => {
+    const dark = !isDark();
+    const theme = dark === systemDark.matches ? null : (dark ? 'dark' : 'light');
+    if (theme) root.dataset.theme = theme;
+    else delete root.dataset.theme;
+    try {
+      if (theme) localStorage.setItem('theme', theme);
+      else localStorage.removeItem('theme');
+    } catch (e) { /* storage blocked: the choice lasts for this page only */ }
+    show();
+  });
+  systemDark.addEventListener('change', show);
+  show();
+})();
+
 // Recipe page: remember ticked ingredients and finished steps in this browser.
 // All language versions list the same ingredients and steps in the same order, so ticks are
 // shared by position across /el/fakes.html, /fr/fakes.html, ...
