@@ -95,10 +95,11 @@ _config.yml            site settings (default language: el)
 _data/languages.yml    languages, interface texts, "fagaki" words
 _layouts/              default (header, menu, footer), home, recipe
 _includes/tagline.html the multilingual home page heading
+_includes/recipe-card.html  one recipe card (home page, related recipes)
 _recipes/<code>/       one folder of recipes per language
 <code>/index.html      one home page per language
 index.html             redirects / to the visitor's language
-assets/                style.css, site.js (menu, checkboxes, search)
+assets/                site.css, site.js (menu, ticks, wake lock, search, random), img/ (icons, link preview)
 TEMPLATE.md            blank recipe to copy
 CLAUDE.md              translation rules for Claude Code
 ```

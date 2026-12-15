@@ -9,46 +9,123 @@
   });
 })();
 
-// Recipe page: remember ticked ingredients in this browser.
-// All language versions list the same ingredients in the same order, so ticks are shared by
-// position across /el/fakes.html, /fr/fakes.html, ...
+// Recipe page: remember ticked ingredients and finished steps in this browser.
+// All language versions list the same ingredients and steps in the same order, so ticks are
+// shared by position across /el/fakes.html, /fr/fakes.html, ...
 (function () {
-  const boxes = document.querySelectorAll('.ingredients input[type=checkbox]');
-  if (!boxes.length) return;
-  const key = 'recipe:' + location.pathname.split('/').pop().replace(/\.html$/, '');
-  let checked = new Set();
-  try {
-    checked = new Set(JSON.parse(localStorage.getItem(key)) || []);
-  } catch (e) { /* storage blocked or corrupt */ }
+  const slug = location.pathname.split('/').pop().replace(/\.html$/, '');
 
-  function update() {
-    boxes.forEach((box) => { box.checked = checked.has(Number(box.dataset.index)); });
+  // Keeps a set of ticked positions in localStorage under `key`.
+  // isOn(el) and setOn(el, on) read and draw one element's state.
+  function persistTicks(key, elements, isOn, setOn) {
+    let ticked = new Set();
     try {
-      if (checked.size) localStorage.setItem(key, JSON.stringify([...checked].sort((a, b) => a - b)));
-      else localStorage.removeItem(key);
-    } catch (e) { /* storage blocked: ticks just won't persist */ }
+      ticked = new Set(JSON.parse(localStorage.getItem(key)) || []);
+    } catch (e) { /* storage blocked or corrupt */ }
+
+    function update() {
+      elements.forEach((el, i) => setOn(el, ticked.has(i)));
+      try {
+        if (ticked.size) localStorage.setItem(key, JSON.stringify([...ticked].sort((a, b) => a - b)));
+        else localStorage.removeItem(key);
+      } catch (e) { /* storage blocked: ticks just won't persist */ }
+    }
+
+    update();
+    return {
+      sync(el) {
+        const i = elements.indexOf(el);
+        if (isOn(el)) ticked.add(i);
+        else ticked.delete(i);
+        update();
+      },
+      clear() {
+        ticked.clear();
+        update();
+      },
+    };
   }
 
-  boxes.forEach((box) => box.addEventListener('change', () => {
-    const i = Number(box.dataset.index);
-    if (box.checked) checked.add(i);
-    else checked.delete(i);
-    update();
+  const lists = [];
+
+  const boxes = [...document.querySelectorAll('.ingredients input[type=checkbox]')];
+  if (boxes.length) {
+    const ingredients = persistTicks('recipe:' + slug, boxes,
+      (box) => box.checked,
+      (box, on) => { box.checked = on; });
+    boxes.forEach((box) => box.addEventListener('change', () => ingredients.sync(box)));
+    lists.push(ingredients);
+  }
+
+  const items = [...document.querySelectorAll('.steps ol > li')];
+  if (items.length) {
+    items.forEach((li) => {
+      li.tabIndex = 0;
+      li.setAttribute('role', 'checkbox');
+    });
+    const steps = persistTicks('steps:' + slug, items,
+      (li) => li.classList.contains('done'),
+      (li, on) => {
+        li.classList.toggle('done', on);
+        li.setAttribute('aria-checked', on);
+      });
+    const toggle = (li) => {
+      li.classList.toggle('done');
+      steps.sync(li);
+    };
+    items.forEach((li) => {
+      li.addEventListener('click', (e) => {
+        if (!e.target.closest('a')) toggle(li);
+      });
+      li.addEventListener('keydown', (e) => {
+        if (e.key === ' ' || e.key === 'Enter') {
+          e.preventDefault();
+          toggle(li);
+        }
+      });
+    });
+    lists.push(steps);
+  }
+
+  document.querySelectorAll('.reset-ticks').forEach((button) => button.addEventListener('click', () => {
+    lists.forEach((list) => list.clear());
   }));
-  document.querySelectorAll('.reset-ingredients').forEach((button) => button.addEventListener('click', () => {
-    checked.clear();
-    update();
-  }));
-  update();
 })();
 
-// Home page: search and filter the recipe list.
+// Recipe page: keep the screen on while cooking, where the browser supports it.
+(function () {
+  const box = document.getElementById('wake-lock');
+  if (!box || !('wakeLock' in navigator)) return;
+  box.closest('label').hidden = false;
+  let lock = null;
+
+  async function request() {
+    try {
+      lock = await navigator.wakeLock.request('screen');
+    } catch (e) {
+      box.checked = false; // refused, e.g. battery saver
+    }
+  }
+
+  box.addEventListener('change', () => {
+    if (box.checked) request();
+    else if (lock) { lock.release(); lock = null; }
+  });
+  // The browser drops the lock when the tab is hidden; take it again on return.
+  document.addEventListener('visibilitychange', () => {
+    if (box.checked && document.visibilityState === 'visible') request();
+  });
+})();
+
+// Home page: search and filter the recipe list, and open a random recipe.
 (function () {
   const list = document.getElementById('recipe-list');
   if (!list) return;
   const search = document.getElementById('search');
-  const tagSelect = document.getElementById('filter-tag');
+  const chips = [...document.querySelectorAll('#filter-tags [data-tag]')];
+  const random = document.getElementById('random-recipe');
   const noResults = document.getElementById('no-results');
+  let tag = '';
 
   // Lowercase and drop accents so searches ignore case and diacritics.
   const normalize = (s) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
@@ -61,7 +138,6 @@
 
   function apply() {
     const words = normalize(search.value).split(/\s+/).filter(Boolean);
-    const tag = tagSelect.value.toLowerCase();
     let shown = 0;
     items.forEach((item) => {
       const match = words.every((w) => item.text.includes(w))
@@ -69,14 +145,33 @@
       item.li.hidden = !match;
       if (match) shown++;
     });
+    chips.forEach((chip) => chip.setAttribute('aria-pressed', chip.dataset.tag.toLowerCase() === tag));
     noResults.hidden = shown > 0;
+    random.disabled = shown === 0;
   }
+
+  // Pressing the active chip again goes back to all recipes.
+  chips.forEach((chip) => chip.addEventListener('click', () => {
+    const value = chip.dataset.tag.toLowerCase();
+    tag = value === tag ? '' : value;
+    apply();
+  }));
+
+  // A random recipe among the ones shown, so a filter gives e.g. a random soup.
+  random.addEventListener('click', () => {
+    const shown = items.filter((item) => !item.li.hidden);
+    if (!shown.length) return;
+    location.href = shown[Math.floor(Math.random() * shown.length)].li.querySelector('a').href;
+  });
 
   // Allow links like /en/?tag=soup or /en/?q=lentils.
   const params = new URLSearchParams(location.search);
   if (params.has('q')) search.value = params.get('q');
-  if (params.has('tag')) tagSelect.value = params.get('tag');
+  if (params.has('tag')) {
+    const wanted = params.get('tag').toLowerCase();
+    if (chips.some((chip) => chip.dataset.tag.toLowerCase() === wanted)) tag = wanted;
+  }
 
-  [search, tagSelect].forEach((el) => el.addEventListener('input', apply));
+  search.addEventListener('input', apply);
   apply();
 })();

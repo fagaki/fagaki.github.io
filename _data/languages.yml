@@ -15,6 +15,9 @@
   ingredients: Υλικά
   method: Εκτέλεση
   reset: Καθαρισμός
+  random: "Τι να μαγειρέψω σήμερα;"
+  keep_awake: "Να μη σβήνει η οθόνη"
+  related: "Δείτε επίσης"
   recipes_license: Συνταγές © των δημιουργών τους, με άδεια
   code_license: Κώδικας ιστότοπου
 - code: en
@@ -30,6 +33,9 @@
   ingredients: Ingredients
   method: Instructions
   reset: Reset
+  random: "What should I cook today?"
+  keep_awake: "Keep the screen on"
+  related: "You might also like"
   recipes_license: Recipes © their authors, licensed
   code_license: Site code
 - code: fr
@@ -45,6 +51,9 @@
   ingredients: Ingrédients
   method: Préparation
   reset: Réinitialiser
+  random: "Qu'est-ce que je cuisine aujourd'hui ?"
+  keep_awake: "Garder l'écran allumé"
+  related: "À découvrir aussi"
   recipes_license: Recettes © leurs auteurs, sous licence
   code_license: Code du site
 - code: de
@@ -60,6 +69,9 @@
   ingredients: Zutaten
   method: Zubereitung
   reset: Zurücksetzen
+  random: "Was koche ich heute?"
+  keep_awake: "Bildschirm anlassen"
+  related: "Das könnte dir auch schmecken"
   recipes_license: Rezepte © ihre Autorinnen und Autoren, lizenziert unter
   code_license: Website-Code
 - code: it
@@ -75,6 +87,9 @@
   ingredients: Ingredienti
   method: Preparazione
   reset: Azzera
+  random: "Cosa cucino oggi?"
+  keep_awake: "Tieni lo schermo acceso"
+  related: "Potrebbe piacerti anche"
   recipes_license: Ricette © dei rispettivi autori, con licenza
   code_license: Codice del sito
 - code: es
@@ -90,6 +105,9 @@
   ingredients: Ingredientes
   method: Preparación
   reset: Restablecer
+  random: "¿Qué cocino hoy?"
+  keep_awake: "Mantener la pantalla encendida"
+  related: "También te puede gustar"
   recipes_license: Recetas © de sus autores, con licencia
   code_license: Código del sitio
 - code: pt
@@ -105,6 +123,9 @@
   ingredients: Ingredientes
   method: Preparação
   reset: Limpar
+  random: "O que cozinho hoje?"
+  keep_awake: "Manter o ecrã ligado"
+  related: "Também pode gostar de"
   recipes_license: Receitas © dos seus autores, com licença
   code_license: Código do site
 - code: fa
@@ -121,5 +142,8 @@
   ingredients: مواد لازم
   method: طرز تهیه
   reset: پاک کردن
+  random: "امروز چی بپزم؟"
+  keep_awake: "صفحه روشن بماند"
+  related: "شاید این‌ها را هم دوست داشته باشید"
   recipes_license: دستور پخت‌ها © متعلق به نویسندگانشان، با مجوز
   code_license: کد سایت

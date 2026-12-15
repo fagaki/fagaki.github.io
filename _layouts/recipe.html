@@ -3,7 +3,8 @@ layout: default
 ---
 {%- assign url_parts = page.url | split: "/" -%}
 {%- assign language = site.data.languages | where: "code", url_parts[1] | first -%}
-{%- assign home = "/" | append: language.code | append: "/" | relative_url -%}
+{%- assign prefix = "/" | append: language.code | append: "/" -%}
+{%- assign home = prefix | relative_url -%}
 <article class="recipe">
   <h1>{{ page.title }}</h1>
 
@@ -11,6 +12,8 @@ layout: default
     {% if page.author %}<span>{{ language.by }} {{ page.author }}</span>{% endif %}
     {% for tag in page.tags %}<a class="tag" href="{{ home }}?tag={{ tag | url_encode }}">{{ tag }}</a>{% endfor %}
   </p>
+
+  <label class="wake-lock no-print" hidden><input type="checkbox" id="wake-lock"> {{ language.keep_awake }}</label>
 
   {% if page.translated_from %}
   {% assign original = site.data.languages | where: "code", page.translated_from | first %}
@@ -27,14 +30,36 @@ layout: default
     <li><label><input type="checkbox" data-index="{{ forloop.index0 }}"> <span>{{ item | escape }}</span></label></li>
     {% endfor %}
   </ul>
-  <button type="button" class="reset-ingredients no-print">{{ language.reset }}</button>
   {% endif %}
 
   <h2>{{ language.method }}</h2>
   <div class="steps">
     {{ content }}
   </div>
+
+  <button type="button" class="reset-ticks no-print">{{ language.reset }}</button>
 </article>
+
+{%- comment -%} Up to 3 other recipes in this language that share a tag; later tags are the more specific ones. {%- endcomment -%}
+{%- assign related = "" | split: "" -%}
+{%- assign same_language = site.recipes | where_exp: "r", "r.url contains prefix" | where_exp: "r", "r.url != page.url" -%}
+{%- assign tags = page.tags | reverse -%}
+{%- for tag in tags -%}
+  {%- assign urls = same_language | where_exp: "r", "r.tags contains tag" | map: "url" -%}
+  {%- assign related = related | concat: urls -%}
+{%- endfor -%}
+{%- assign related = related | uniq | slice: 0, 3 -%}
+{%- if related.size > 0 %}
+<section class="related no-print">
+  <h2>{{ language.related }}</h2>
+  <ul class="cards">
+    {%- for url in related -%}
+    {%- assign recipe = site.recipes | where: "url", url | first %}
+    {% include recipe-card.html recipe=recipe language=language %}
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}
 
 <script type="application/ld+json">
 {

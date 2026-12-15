@@ -5,6 +5,7 @@
   --accent: #b5502d;
   --border: #e6ded3;
   --surface: #f6f0e7;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   color-scheme: light dark;
 }
 
@@ -44,6 +45,7 @@ button, select, input {
 
 button { cursor: pointer; background: var(--surface); }
 button:hover { border-color: var(--accent); }
+button:disabled { opacity: 0.5; cursor: default; border-color: var(--border); }
 
 .visually-hidden {
   position: absolute;
@@ -66,8 +68,9 @@ button:hover { border-color: var(--accent); }
 }
 
 .site-title {
+  font-family: var(--serif);
   font-weight: 700;
-  font-size: 1.25rem;
+  font-size: 1.5rem;
   text-decoration: none;
 }
 
@@ -80,9 +83,13 @@ button:hover { border-color: var(--accent); }
 }
 
 /* Shared bits */
-h1 { line-height: 1.2; margin: 1.5rem 0 0.5rem; }
-h2 { margin-top: 2rem; font-size: 1.25rem; }
-h1.tagline { font-size: 1.5rem; }
+h1, h2 { font-family: var(--serif); }
+h1 { line-height: 1.2; margin: 1.5rem 0 0.5rem; font-size: 2.25rem; }
+h2 { margin-top: 2rem; font-size: 1.375rem; }
+h1.tagline { font-size: 1.375rem; font-weight: 400; color: var(--muted); }
+
+/* Serif fonts have no Persian letters: keep the system font there. */
+:lang(fa) :is(h1, h2, .site-title, .card-title) { font-family: inherit; }
 
 .meta { color: var(--muted); font-size: 0.9375rem; }
 .meta > * + * { margin-inline-start: 0.6rem; }
@@ -90,38 +97,97 @@ h1.tagline { font-size: 1.5rem; }
 .tag {
   display: inline-block;
   padding: 0 0.5rem;
+  border: 0;
   border-radius: 999px;
   background: var(--surface);
   color: var(--muted);
   font-size: 0.8125rem;
+  line-height: 1.6;
   text-decoration: none;
 }
+
+a.tag:hover { color: var(--accent); }
 
 /* Home page */
 .filters {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
-  margin: 1.5rem 0;
+  margin: 1.5rem 0 0.75rem;
 }
 
 .filters input { flex: 1 1 14rem; }
 
-.recipe-list { list-style: none; padding: 0; margin: 0; }
+.random { color: var(--accent); font-weight: 600; }
 
-.recipe-list li {
-  padding: 0.75rem 0;
-  border-bottom: 1px solid var(--border);
+/* Tag chips: one active at a time */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.5rem;
 }
 
-.recipe-list a {
-  display: block;
-  font-size: 1.125rem;
-  font-weight: 600;
+.chips .tag {
+  padding: 0.2rem 0.75rem;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  font-size: 0.875rem;
+}
+
+.chips .tag:hover { border-color: var(--accent); color: var(--accent); }
+
+.chips .tag[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg);
+}
+
+/* Recipe cards (home page and related recipes) */
+.cards {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 0.75rem;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+
+.card:hover, .card:focus-within {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 0.08);
+}
+
+.card-title {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.3;
   text-decoration: none;
 }
 
-.recipe-list .tag { margin-inline-start: 0.3rem; }
+/* The title link covers the whole card. */
+.card-title::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.card-title:focus-visible { outline: none; }
+.card:has(.card-title:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.card-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: auto; padding-top: 0.4rem; }
+.card .tag { background: var(--bg); }
+
+#no-results { color: var(--muted); }
 
 /* Recipe page */
 .recipe .note { margin: 0; color: var(--muted); font-size: 0.9375rem; }
@@ -154,6 +220,31 @@ h1.tagline { font-size: 1.5rem; }
 .steps li::marker { color: var(--accent); font-weight: 700; }
 .steps ol:lang(fa) { list-style-type: persian; }
 
+/* Tap a step to mark it done. */
+.steps li[role="checkbox"] { cursor: pointer; border-radius: 4px; }
+.steps li[role="checkbox"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.steps li.done {
+  color: var(--muted);
+  text-decoration: line-through;
+  text-decoration-color: var(--border);
+}
+.steps li.done::marker { color: var(--muted); }
+
+.wake-lock {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-top: 0.75rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  cursor: pointer;
+}
+.wake-lock input { accent-color: var(--accent); width: 1.1rem; height: 1.1rem; margin: 0; }
+
+.reset-ticks { margin-top: 1rem; }
+
+.related { margin-top: 3rem; }
+
 /* Print: just the recipe, black on white */
 @media print {
   :root {
@@ -165,6 +256,7 @@ h1.tagline { font-size: 1.5rem; }
   .no-print, .site-footer { display: none !important; }
   .site-header { border: 0; padding: 0; }
   .ingredients input { -webkit-appearance: none; appearance: none; border: 1px solid #000; }
-  .ingredients input:checked + span { text-decoration: none; color: #000; }
+  .ingredients input:checked + span, .steps li.done { text-decoration: none; color: #000; }
+  .steps li.done::marker { color: #000; }
   a { text-decoration: none; }
 }
