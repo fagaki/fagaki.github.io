@@ -307,6 +307,8 @@ a.tag:hover { color: var(--accent); }
 /* Recipe page */
 .recipe .note { margin: 0; color: var(--muted); font-size: 0.9375rem; }
 
+.servings { color: var(--muted); font-size: 1rem; font-weight: normal; }
+
 .ingredients { list-style: none; padding: 0; }
 
 .ingredients label {

@@ -43,6 +43,7 @@ Each entry in [_data/languages.yml](_data/languages.yml) holds the language code
 title: Μουσακάς
 author: Μαρία
 tags: [κυρίως, φούρνος]
+servings: "6-8"
 ingredients:
   - 3 μελιτζάνες
   - 500 γρ. κιμάς
@@ -56,6 +57,7 @@ ingredients:
 Tips:
 
 - **File name = URL.** Use Latin letters, digits and hyphens (`moussaka.md`, `makaronia-me-kima.md`), and the same name in every language folder. Never use `index`.
+- **Servings** is how many people the recipe feeds: a range in quotes (`"4-6"`), or one number. It is shown next to the Ingredients heading. Set it only in the original recipe: the translations show the original's value.
 - **Ingredients** are a YAML list, one item per line, each starting with `- `. Put quotes around an item that contains a colon.
 - **Steps** go below the second `---` as a numbered Markdown list.
 - A recipe missing in some language simply doesn't appear on that language's home page; the menu then points to that language's home page.

@@ -32,6 +32,7 @@ Rules:
 - `title` is a natural dish name in the target language, not a transliteration.
 - `author`: the name written in the target language's script (Ελένη becomes Eleni in Latin-script languages).
 - `tags`: translate each tag, keeping one tag word per original tag.
+- `servings` stays only in the original; do not copy it into translations (the page shows the original's value).
 - Same steps as the original, as a numbered Markdown list. Do not add tips or drop details.
 - Quote YAML strings that contain ": ".
 - When a recipe changes, update its translations too.

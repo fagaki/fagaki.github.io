@@ -2,6 +2,7 @@
 # code: ISO 639-1 code, also the URL prefix and the folder name in _recipes/ · name: the language's own name
 # dir: rtl for right-to-left scripts (default ltr) · fagaki: the word "Φαγάκι" in that language (all of them shown under the site title)
 # tagline: the heading of that language's home page
+# servings: shown after the ingredients heading, %n is replaced by the recipe's number of people
 # The other keys are the interface texts in that language.
 - code: el
   name: Ελληνικά
@@ -18,6 +19,7 @@
   by: από
   original: "Αρχική συνταγή:"
   ingredients: Υλικά
+  servings: "για %n άτομα"
   method: Εκτέλεση
   reset: Καθαρισμός
   random: "Τι να μαγειρέψω σήμερα;"
@@ -40,6 +42,7 @@
   by: by
   original: "Original recipe:"
   ingredients: Ingredients
+  servings: "for %n people"
   method: Instructions
   reset: Reset
   random: "What should I cook today?"
@@ -62,6 +65,7 @@
   by: par
   original: "Recette originale :"
   ingredients: Ingrédients
+  servings: "pour %n personnes"
   method: Préparation
   reset: Réinitialiser
   random: "Que cuisiner aujourd'hui ?"
@@ -84,6 +88,7 @@
   by: von
   original: "Originalrezept:"
   ingredients: Zutaten
+  servings: "für %n Personen"
   method: Zubereitung
   reset: Zurücksetzen
   random: "Was koche ich heute?"
@@ -106,6 +111,7 @@
   by: di
   original: "Ricetta originale:"
   ingredients: Ingredienti
+  servings: "per %n persone"
   method: Preparazione
   reset: Azzera
   random: "Cosa cucino oggi?"
@@ -128,6 +134,7 @@
   by: de
   original: "Receta original:"
   ingredients: Ingredientes
+  servings: "para %n personas"
   method: Preparación
   reset: Restablecer
   random: "¿Qué cocino hoy?"
@@ -150,6 +157,7 @@
   by: por
   original: "Receita original:"
   ingredients: Ingredientes
+  servings: "para %n pessoas"
   method: Preparação
   reset: Limpar
   random: "O que vou cozinhar hoje?"
@@ -173,6 +181,7 @@
   by: از
   original: "دستور پخت اصلی:"
   ingredients: مواد لازم
+  servings: "برای %n نفر"
   method: طرز تهیه
   reset: پاک کردن
   random: "امروز چی بپزم؟"
@@ -195,6 +204,7 @@
   by: của
   original: "Công thức gốc:"
   ingredients: Nguyên liệu
+  servings: "cho %n người"
   method: Cách làm
   reset: Đặt lại
   random: "Hôm nay nấu gì?"

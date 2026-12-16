@@ -5,6 +5,19 @@ layout: default
 {%- assign language = site.data.languages | where: "code", url_parts[1] | first -%}
 {%- assign prefix = "/" | append: language.code | append: "/" -%}
 {%- assign home = prefix | relative_url -%}
+{%- comment -%} servings is set only in the original recipe; translations show the original's value. {%- endcomment -%}
+{%- assign source = page -%}
+{%- if page.translated_from -%}
+  {%- assign source_url = "/" | append: page.translated_from | append: "/" | append: page.slug | append: ".html" -%}
+  {%- assign source = site.recipes | where: "url", source_url | first -%}
+{%- endif -%}
+{%- assign servings = "" -%}
+{%- if source.servings -%}
+  {%- assign servings = source.servings | append: "" -%}
+  {%- if language.code == "fa" -%}
+    {%- assign servings = servings | replace: "0", "۰" | replace: "1", "۱" | replace: "2", "۲" | replace: "3", "۳" | replace: "4", "۴" | replace: "5", "۵" | replace: "6", "۶" | replace: "7", "۷" | replace: "8", "۸" | replace: "9", "۹" -%}
+  {%- endif -%}
+{%- endif -%}
 <article class="recipe">
   <h1>{{ page.title }}</h1>
 
@@ -24,7 +37,7 @@ layout: default
   <label class="wake-lock no-print" hidden><input type="checkbox" id="wake-lock"> {{ language.keep_awake }}</label>
 
   {% if page.ingredients %}
-  <h2>{{ language.ingredients }}</h2>
+  <h2>{{ language.ingredients }}{% if servings != "" %} <span class="servings">({{ language.servings | replace: "%n", servings }})</span>{% endif %}</h2>
   <ul class="ingredients">
     {% for item in page.ingredients %}
     <li><label><input type="checkbox" data-index="{{ forloop.index0 }}"> <span>{{ item | escape }}</span></label></li>
@@ -74,6 +87,9 @@ layout: default
   {%- endif %}
   {%- if page.tags %},
   "keywords": {{ page.tags | join: ", " | jsonify }}
+  {%- endif %}
+  {%- if source.servings %},
+  "recipeYield": {{ source.servings | append: "" | jsonify }}
   {%- endif %}
   {%- if page.ingredients %},
   "recipeIngredient": {{ page.ingredients | jsonify }}

@@ -27,6 +27,7 @@ Collect every doubtful reading and ask the user once, with a recommended answer 
 - a word that is probably a slip (e.g. "φύλλο κανέλας" for "ξύλο κανέλας")
 - an ingredient used in the steps but missing from the list, or listed but never used
 - who the author is, if the notebook is not from an author already on the site
+- how many people the recipe serves, if the scan does not say (propose an estimated range such as "4-6" from the quantities and the type of dish)
 
 Do not ask about plain spelling or punctuation.
 
@@ -37,6 +38,7 @@ File: `_recipes/<source code>/<name>.md`, where `<name>` is a lowercase ASCII tr
 - `title`: as written, with spelling corrected.
 - `author`: the notebook's author as on the site (Ανθούλα for the Greek notebook scans so far).
 - `tags`: 2 or 3 short words. Reuse tags that already exist on the site (`grep -h '^tags:' _recipes/<code>/*.md | sort | uniq -c`) before inventing new ones. Each tag must be translatable as one tag.
+- `servings`: the number of people, as the scan states it or as answered in step 3. Translations do not get this field.
 - `ingredients`: one list item per handwritten line, in the same order. Capitalise the first word, use the nominative, replace dashes between items with commas.
 - Steps: split the running text into a numbered list, one action group per step, in the original order.
 - Keep the closing wish (Καλή όρεξη! · Καλή επιτυχία!) as a last line after the steps.

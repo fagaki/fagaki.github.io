@@ -2,6 +2,7 @@
 title: Αρακάς
 author: Ανθούλα
 tags: [λαχανικά, αρακάς]
+servings: "4-6"
 ingredients:
   - Αρακάς
   - Καρότα
